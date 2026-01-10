@@ -1,219 +1,169 @@
-# English Learning App (Bookky) 📚
+# Booky Lingua 🌍📚
 
-A comprehensive English language learning mobile application built with Flutter, featuring interactive reading, listening, speaking practice, translation, and gamification features.
+Booky Lingua, dil öğrenmeyi eğlenceli ve etkileşimli hale getiren kapsamlı bir Flutter uygulamasıdır. AWS Amplify ile güçlendirilmiş bu uygulama, kullanıcılarına okuma, dinleme, konuşma ve çeviri gibi çeşitli dil öğrenme özellikleri sunar.
 
-## 🌟 Features
+## ✨ Özellikler
 
-- **📖 Reading & Listening**: Interactive book reading with audio playback
-- **🌐 AI Translation**: Word and sentence translation using AWS Translate
-- **🎤 Speaking Bot**: AI-powered speaking practice and conversation
-- **🎵 Music Integration**: Learn English through song lyrics analysis
-- **📰 News Reading**: Read news articles at different difficulty levels
-- **🏆 Gamification**: Earn points, badges, and compete on leaderboards
-- **📊 Statistics**: Track your learning progress and achievements
-- **👤 User Profiles**: Personalized learning experience
-- **☁️ Cloud Sync**: Sync your data across devices with AWS Amplify
+- 🔐 **Kimlik Doğrulama**: AWS Cognito ile güvenli kullanıcı girişi
+- 📖 **Okuma ve Dinleme**: İnteraktif metin okuma ve dinleme alıştırmaları
+- 🗣️ **Konuşma Pratiği**: AI destekli konuşma asistanı ile telaffuz geliştirme
+- 🌐 **Çeviri**: Anlık metin çevirisi özelliği
+- 📰 **Haber Okuma**: Güncel haberlerle dil öğrenme
+- 📚 **Sözlük**: Kelime öğrenme ve saklama
+- 🎮 **Gamification**: Oyunlaştırma ile motivasyon
+- 📊 **Liderlik Tablosu**: Diğer kullanıcılarla rekabet
+- 🎵 **Müzik Entegrasyonu**: Müzik ile dil öğrenme
+- 📈 **İstatistikler**: İlerleme takibi ve analiz
 
-## 🛠️ Tech Stack
+## 🏗️ Proje Yapısı
 
-- **Framework**: Flutter (Dart)
-- **Backend**: AWS Amplify
-- **Authentication**: AWS Cognito
-- **Storage**: AWS S3
-- **AI Services**: AWS Translate, AWS Polly (via Amplify Predictions)
+```
+booky-lingua-master/
+├── src/
+│   └── flutter/
+│       └── bookky_app/          # Ana Flutter uygulaması
+│           ├── lib/
+│           │   ├── main.dart
+│           │   ├── screens/     # Ekranlar
+│           │   ├── services/    # Servisler (Auth, News)
+│           │   └── widgets/     # Özel widget'lar
+│           ├── android/         # Android platform dosyaları
+│           ├── ios/             # iOS platform dosyaları
+│           ├── web/             # Web platform dosyaları
+│           └── pubspec.yaml     # Bağımlılıklar
+├── amplify_backup_*/            # AWS Amplify yedekleri
+├── GEREKSINIMLER.md            # Detaylı gereksinim listesi
+└── README.md                    # Bu dosya
+```
 
-## 📋 Requirements
+## 🚀 Hızlı Başlangıç
 
-See [REQUIREMENTS.md](REQUIREMENTS.md) for detailed system requirements and dependencies.
+### Ön Gereksinimler
 
-## 🚀 Getting Started
+1. **Flutter SDK** (3.8.1 veya üzeri)
+2. **Dart SDK** (Flutter ile birlikte gelir)
+3. **Android Studio** (Android geliştirme için)
+4. **Xcode** (iOS geliştirme için - yalnızca macOS)
+5. **AWS Hesabı** (Amplify servisleri için)
 
-### Prerequisites
+Detaylı gereksinim listesi için [GEREKSINIMLER.md](GEREKSINIMLER.md) dosyasına bakın.
 
-1. **Flutter SDK** (3.8.1 or higher)
+### Kurulum
+
+1. **Projeyi klonlayın**
    ```bash
-   flutter --version
+   git clone <repository-url>
+   cd booky-lingua-master
    ```
 
-2. **Dart SDK** (included with Flutter)
-
-3. **Platform-specific requirements**:
-   - **Android**: Android Studio, Android SDK
-   - **iOS**: Xcode (macOS only)
-   - **Web**: Chrome (for testing)
-   - **Windows**: Visual Studio with C++ tools
-   - **Linux**: CMake, GTK development libraries
-   - **macOS**: Xcode
-
-4. **AWS Account** (for Amplify services)
-   - AWS Cognito (Authentication)
-   - AWS S3 (Storage)
-   - AWS Translate & Polly (Predictions)
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/hsynzurnaci/english-learning-app.git
-   cd english-learning-app
-   ```
-
-2. **Navigate to Flutter app directory**
+2. **Bağımlılıkları yükleyin**
    ```bash
    cd src/flutter/bookky_app
-   ```
-
-3. **Install dependencies**
-   ```bash
    flutter pub get
    ```
 
-4. **Configure AWS Amplify**
-   - Set up AWS Amplify in your project
-   - Configure `amplifyconfiguration.dart` with your AWS credentials
-   - Run `amplify init` if needed
+3. **AWS Amplify yapılandırmasını oluşturun**
+   ```bash
+   npm install -g @aws-amplify/cli
+   amplify configure
+   amplify init
+   amplify add auth
+   amplify add storage
+   amplify push
+   ```
 
-5. **Run the app**
+4. **Uygulamayı çalıştırın**
    ```bash
    flutter run
    ```
 
-## 📱 Platform Support
+## 🛠️ Teknolojiler
+
+- **Flutter**: Cross-platform UI framework
+- **Dart**: Programlama dili
+- **AWS Amplify**: Backend servisleri
+  - **Amazon Cognito**: Kimlik doğrulama
+  - **Amazon S3**: Dosya depolama
+- **Material Design 3**: Modern UI tasarımı
+
+## 📱 Desteklenen Platformlar
 
 - ✅ Android
 - ✅ iOS
 - ✅ Web
-- ✅ Windows
-- ✅ Linux
-- ✅ macOS
+- ✅ Windows (deneysel)
+- ✅ macOS (deneysel)
+- ✅ Linux (deneysel)
 
-## 📦 Dependencies
+## 📝 Geliştirme
 
-### Main Dependencies
-- `flutter` (SDK)
-- `amplify_flutter: ^2.6.0`
-- `amplify_auth_cognito: ^2.6.0`
-- `amplify_storage_s3: ^2.6.0`
-- `curved_navigation_bar: ^1.0.3`
-- `file_picker: ^8.0.3`
-- `http: ^1.2.2`
-- `cupertino_icons: ^1.0.8`
+### Kod Yapısı
 
-### Dev Dependencies
-- `flutter_test` (SDK)
-- `flutter_lints: ^6.0.0`
-- `build_runner: ^2.4.11`
+- **screens/**: Tüm uygulama ekranları
+- **services/**: API ve authentication servisleri
+- **widgets/**: Yeniden kullanılabilir UI bileşenleri
 
-## 🏗️ Project Structure
+### Çalıştırma
 
-```
-english-learning-app/
-├── src/
-│   └── flutter/
-│       └── bookky_app/
-│           ├── lib/
-│           │   ├── screens/          # App screens
-│           │   ├── widgets/          # Reusable widgets
-│           │   ├── services/         # Business logic services
-│           │   └── main.dart         # App entry point
-│           ├── android/              # Android platform code
-│           ├── ios/                  # iOS platform code
-│           ├── web/                  # Web platform code
-│           ├── windows/              # Windows platform code
-│           ├── linux/                # Linux platform code
-│           ├── macos/                # macOS platform code
-│           ├── assets/               # Images, fonts, etc.
-│           ├── amplify/              # AWS Amplify configuration
-│           └── pubspec.yaml          # Flutter dependencies
-└── README.md
-```
-
-## 🔧 Configuration
-
-### AWS Amplify Setup
-
-1. Install Amplify CLI globally:
-   ```bash
-   npm install -g @aws-amplify/cli
-   ```
-
-2. Configure Amplify:
-   ```bash
-   amplify configure
-   ```
-
-3. Initialize Amplify in the project:
-   ```bash
-   cd src/flutter/bookky_app
-   amplify init
-   ```
-
-4. Add required services:
-   ```bash
-   amplify add auth
-   amplify add storage
-   amplify add predictions
-   ```
-
-5. Deploy:
-   ```bash
-   amplify push
-   ```
-
-## 🧪 Testing
-
-Run tests with:
 ```bash
-flutter test
+# Android
+flutter run -d android
+
+# iOS
+flutter run -d ios
+
+# Web
+flutter run -d chrome
+
+# Belirli bir cihaz için
+flutter devices  # Mevcut cihazları listele
+flutter run -d <device-id>
 ```
 
-## 📝 Building for Production
+### Build
 
-### Android
 ```bash
+# Android APK
 flutter build apk --release
-# or
+
+# Android App Bundle
 flutter build appbundle --release
-```
 
-### iOS
-```bash
+# iOS
 flutter build ios --release
-```
 
-### Web
-```bash
+# Web
 flutter build web --release
 ```
 
-### Windows
-```bash
-flutter build windows --release
-```
+## 🔒 Güvenlik
 
-## 🤝 Contributing
+- AWS Cognito ile güvenli kimlik doğrulama
+- Amplify configuration dosyaları `.gitignore` içinde (her geliştirici kendi yapılandırmasını oluşturmalı)
+- Hassas bilgiler için environment variables kullanımı
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+## 🤝 Katkıda Bulunma
 
-## 📄 License
+1. Bu repository'yi fork edin
+2. Yeni bir branch oluşturun (`git checkout -b feature/AmazingFeature`)
+3. Değişikliklerinizi commit edin (`git commit -m 'Add some AmazingFeature'`)
+4. Branch'inizi push edin (`git push origin feature/AmazingFeature`)
+5. Bir Pull Request oluşturun
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+## 📄 Lisans
 
-## 👨‍💻 Author
+Bu proje özel bir lisans altındadır.
 
-**hsynzurnaci**
+## 📧 İletişim
 
-## 🙏 Acknowledgments
+Sorularınız veya önerileriniz için lütfen bir issue oluşturun.
 
-- Flutter team for the amazing framework
-- AWS Amplify for backend services
-- All open-source contributors
+## 🙏 Teşekkürler
 
-## 📞 Support
-
-For support, please open an issue in the GitHub repository.
+- Flutter ekibine harika framework için
+- AWS Amplify ekibine backend servisleri için
+- Tüm açık kaynak kütüphane geliştiricilerine
 
 ---
 
-Made with ❤️ using Flutter
-
+**Not**: Bu uygulama AWS Amplify servislerini kullanır. Üretim ortamında kullanmadan önce AWS maliyetlerini kontrol etmeyi unutmayın.
