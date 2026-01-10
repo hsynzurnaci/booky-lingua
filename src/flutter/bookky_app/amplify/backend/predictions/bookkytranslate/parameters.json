@@ -1,0 +1,14 @@
+{
+    "resourceName": "bookkytranslate",
+    "convertPolicyName": "translateTextPolicyc3b695df",
+    "authRoleName": {
+        "Ref": "AuthRoleName"
+    },
+    "unauthRoleName": {
+        "Ref": "UnauthRoleName"
+    },
+    "convertType": "translateText",
+    "sourceLang": "en",
+    "targetLang": "tr",
+    "access": "authAndGuest"
+}

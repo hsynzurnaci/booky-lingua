@@ -1,0 +1,14 @@
+{
+  "resourceName": "bookkystorage",
+  "policyUUID": "e902d18e",
+  "bucketName": "bookyb80851d7eecc4db4b9cb4eb66f2e6a16",
+  "storageAccess": "authAndGuest",
+  "guestAccess": [
+    "READ"
+  ],
+  "authAccess": [
+    "READ"
+  ],
+  "triggerFunction": "NONE",
+  "groupAccess": {}
+}

@@ -1,0 +1,1 @@
+This is a placeholder for a paper texture image. In a real application, you would have an actual image file here.

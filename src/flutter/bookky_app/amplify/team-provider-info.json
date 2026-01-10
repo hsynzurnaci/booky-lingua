@@ -1,0 +1,27 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-booky-dev-bca52-authRole",
+      "UnauthRoleArn": "arn:aws:iam::760660568362:role/amplify-booky-dev-bca52-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::760660568362:role/amplify-booky-dev-bca52-authRole",
+      "Region": "eu-central-1",
+      "DeploymentBucketName": "amplify-booky-dev-bca52-deployment",
+      "UnauthRoleName": "amplify-booky-dev-bca52-unauthRole",
+      "StackName": "amplify-booky-dev-bca52",
+      "StackId": "arn:aws:cloudformation:eu-central-1:760660568362:stack/amplify-booky-dev-bca52/c44c9180-d9ac-11f0-9eb7-0260046eab6f",
+      "AmplifyAppId": "d3he22zc1co495"
+    },
+    "categories": {
+      "auth": {
+        "booky2fd5a7c7": {}
+      },
+      "storage": {
+        "bookkystorage": {}
+      },
+      "predictions": {
+        "bookkytranslate": {},
+        "bookkypolly": {}
+      }
+    }
+  }
+}
